@@ -45,6 +45,7 @@
                             <th>Start Date</th>
                             <th>End Date</th>
                             <th>Total Cost</th>
+                            <th>Rental ID</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -55,6 +56,7 @@
                             <td>{{ rental.start }}</td>
                             <td>{{ rental.end }}</td>
                             <td>${{ rental.cost }}</td>
+                            <td>{{ rental.id}}</td>
                         </tr>
                         {% endfor %}
                     </tbody>
